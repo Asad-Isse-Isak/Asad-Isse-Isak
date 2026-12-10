@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Asad Isse</h1>
+<h1 align="center">Hi 👋, I'm Asad Isse Isak</h1>
 <h3 align="center">A Passionate Full Stack & Frontend Developer from Somalia 🇸🇴</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
@@ -21,6 +21,7 @@
 - 💬 Ask me about **React, Vite, MERN Stack**
 - 📫 Reach me at **asadisse12@gmail.com**
 - ⚡ Fun fact: **I love building modern web apps**
+- Pentesting: I'm ethical hacking or Bug bounty
 
 ---
 
