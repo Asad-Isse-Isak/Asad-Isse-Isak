@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Asad Isse Isak</h1>
-<h3 align="center">A Passionate Full Stack & Frontend Developer from Somalia 🇸🇴</h3>
+<h3 align="center">A Passionate Software Engineer, Ethical hacker Or Penetration Tester from Somalia 🇸🇴</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github-profile-trophy.vercel.app/?username=mr-isse">
+  <a href="https://github-profile-trophy.vercel.app/?username=Asad-Isse-Isak">
     <img src="https://github-profile-trophy.vercel.app/?username=mr-isse&theme=algolia&margin-w=15&margin-h=15" />
   </a>
 </p>
@@ -16,11 +16,11 @@
 ---
 
 ### 👨‍💻 About Me
-- 🔭 I’m currently working on **School System Management**
-- 🌱 I’m currently learning **React Native**
-- 💬 Ask me about **React, Vite, MERN Stack**
+- 🔭 I’m currently working on **Dukaamo somali marketplace**
+- 🌱 I’m currently learning **Ethical Hacking**
+- 💬 Ask me about **Software Engineer, Data sciences and PenetrationTesting**
 - 📫 Reach me at **asadisse12@gmail.com**
-- ⚡ Fun fact: **I love building modern web apps**
+- ⚡ Fun fact: **I love building modern web apps and bug bounty web security**
 - Pentesting: I'm ethical hacking or Bug bounty
 
 ---
@@ -46,13 +46,13 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=mr-isse&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=Asad-Isse-Isak&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mr-isse&theme=tokyonight" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Asad-Isse-Isak&theme=tokyonight" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-isse&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asad-Isse-Isak&layout=compact&theme=tokyonight" />
 </p>
